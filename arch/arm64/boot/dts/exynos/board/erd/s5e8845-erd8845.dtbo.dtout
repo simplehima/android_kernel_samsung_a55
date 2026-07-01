@@ -1,0 +1,2 @@
+arch/arm64/boot/dts/exynos/board/erd/camera/s5e8845-erd8845-camera.dtsi:573.17-586.4: Warning (unit_address_format): /fragment@5/__overlay__/is-actuator@0C: unit name should not have leading 0s
+arch/arm64/boot/dts/exynos/board/erd/camera/s5e8845-erd8845-camera.dtsi:588.17-601.4: Warning (unit_address_format): /fragment@5/__overlay__/is-actuator@0F: unit name should not have leading 0s

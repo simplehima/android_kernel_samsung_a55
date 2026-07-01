@@ -1,0 +1,126 @@
+/home/azab/kernel/a55/kernel/tools/bpf/resolve_btfids/libbpf/staticobjs/nlattr.o \
+  /home/azab/kernel/a55/kernel/tools/bpf/resolve_btfids/libbpf/staticobjs/nlattr.o: \
+  nlattr.c /usr/include/errno.h /usr/include/features.h \
+  /usr/include/features-time64.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/stdc-predef.h /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/bits/errno.h /usr/include/linux/errno.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/asm/errno.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/asm/../../../arch/x86/include/uapi/asm/errno.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/asm-generic/errno.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/asm-generic/errno-base.h \
+  /usr/include/string.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/stddef.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stddef_size_t.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stddef_null.h \
+  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
+  /usr/include/strings.h /usr/include/stdio.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/stdarg.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stdarg___gnuc_va_list.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h \
+  /usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/stdio.h \
+  /usr/include/linux/rtnetlink.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/types.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/stdbool.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stddef_header_macro.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stddef_ptrdiff_t.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stddef_wchar_t.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stddef_offsetof.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/stdint.h \
+  /usr/include/stdint.h /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/asm/types.h \
+  /usr/include/asm-generic/types.h /usr/include/asm-generic/int-ll64.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/asm/bitsperlong.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/asm/../../../arch/x86/include/uapi/asm/bitsperlong.h \
+  /home/azab/kernel/a55/kernel/tools/include/asm-generic/bitsperlong.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/asm-generic/bitsperlong.h \
+  /usr/include/x86_64-linux-gnu/asm/posix_types.h \
+  /usr/include/x86_64-linux-gnu/asm/posix_types_64.h \
+  /usr/include/asm-generic/posix_types.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/linux/netlink.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/kernel.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stdarg_header_macro.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stdarg_va_list.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stdarg_va_arg.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stdarg___va_copy.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/__stdarg_va_copy.h \
+  /usr/include/assert.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/build_bug.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/compiler.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/compiler_types.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/compiler-gcc.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/math.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/panic.h \
+  /usr/include/stdlib.h /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/endian.h /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/alloca.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/byteswap.h /usr/include/linux/socket.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/linux/if_link.h \
+  /usr/include/linux/if_addr.h /usr/include/linux/neighbour.h nlattr.h \
+  libbpf_internal.h \
+  /home/azab/toolchains/clang-20/lib/clang/20/include/limits.h \
+  /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+  /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+  /usr/include/linux/limits.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
+  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min.h \
+  /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+  /home/azab/kernel/a55/kernel/tools/include/linux/err.h \
+  /usr/include/fcntl.h /usr/include/x86_64-linux-gnu/bits/fcntl.h \
+  /usr/include/x86_64-linux-gnu/bits/fcntl-linux.h \
+  /usr/include/x86_64-linux-gnu/bits/stat.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_stat.h /usr/include/unistd.h \
+  /usr/include/x86_64-linux-gnu/bits/posix_opt.h \
+  /usr/include/x86_64-linux-gnu/bits/environments.h \
+  /usr/include/x86_64-linux-gnu/bits/confname.h \
+  /usr/include/x86_64-linux-gnu/bits/getopt_posix.h \
+  /usr/include/x86_64-linux-gnu/bits/getopt_core.h \
+  /usr/include/x86_64-linux-gnu/bits/unistd_ext.h relo_core.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/linux/bpf.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/linux/bpf_common.h \
+  libbpf.h libbpf_common.h libbpf_version.h libbpf_legacy.h btf.h \
+  /home/azab/kernel/a55/kernel/tools/include/uapi/linux/btf.h

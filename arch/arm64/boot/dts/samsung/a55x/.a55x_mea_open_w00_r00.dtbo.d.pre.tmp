@@ -1,0 +1,33 @@
+arch/arm64/boot/dts/samsung/a55x/.a55x_mea_open_w00_r00.dtbo.dts.tmp: \
+  arch/arm64/boot/dts/samsung/a55x/a55x_mea_open_w00_r00.dts \
+  scripts/dtc/include-prefixes/dt-bindings/display/panel-display.h \
+  scripts/dtc/include-prefixes/dt-bindings/display/exynos-display.h \
+  arch/arm64/boot/dts/samsung/a55x/../display_s6e3fc5_a55x_adaptive_mipi.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/display/rf-band-id.h \
+  arch/arm64/boot/dts/samsung/a55x/../display_ana6710_a55x_adaptive_mipi.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/clock/s5e8845.h \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/s5e8845.h \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/arm-gic.h \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/irq.h \
+  arch/arm64/boot/dts/samsung/a55x/../../exynos/board/erd/erd8845-pmic.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung/s5e8845-esca-ipc.h \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung/esca-ipc.h \
+  scripts/dtc/include-prefixes/dt-bindings/battery/sec-battery.h \
+  arch/arm64/boot/dts/samsung/a55x/s5e8845.a55x_mea_open.00.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/s5e8845-a55x_common.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/gpio/gpio.h \
+  arch/arm64/boot/dts/samsung/a55x/../../exynos/board/erd/s5e8845-erd8845-gnss.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung/exynos-gnss.h \
+  arch/arm64/boot/dts/samsung/a55x/../../exynos/board/erd/s5e8845-cp-s5328ap-sipc.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung/exynos-cpif.h \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung,sysmmu-v9.h \
+  arch/arm64/boot/dts/samsung/a55x/../s5e8845-sec_pm_common.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/../s5e8845_wakeup_cpu_allocator.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/../s5e8845_common.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/camera/s5e8845-a55x-camera_01.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/camera/exynos_is_dt.h \
+  arch/arm64/boot/dts/samsung/a55x/camera/module_imx906.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/camera/module_gn5.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/camera/module_imx616.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/camera/module_imx258.dtsi \
+  arch/arm64/boot/dts/samsung/a55x/camera/module_gc05a3.dtsi

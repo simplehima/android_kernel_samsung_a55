@@ -1,0 +1,1 @@
+arch/arm64/boot/dts/exynos/board/erd/s5e9945_s5400-erd9945_common.dtsi:1435.9-1454.3: Warning (interrupts_property): /fragment@61/__overlay__: Missing interrupt-parent

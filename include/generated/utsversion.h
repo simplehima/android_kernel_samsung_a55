@@ -1,0 +1,1 @@
+#define UTS_VERSION "#2 SMP PREEMPT Wed Jul  1 16:44:57 EEST 2026"

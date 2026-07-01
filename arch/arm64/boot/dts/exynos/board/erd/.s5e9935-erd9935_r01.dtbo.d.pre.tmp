@@ -1,0 +1,20 @@
+arch/arm64/boot/dts/exynos/board/erd/.s5e9935-erd9935_r01.dtbo.dts.tmp: \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9935-erd9935_r01.dts \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9935-erd9935_common.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/s5e9935.h \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/arm-gic.h \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/irq.h \
+  scripts/dtc/include-prefixes/dt-bindings/gpio/gpio.h \
+  arch/arm64/boot/dts/exynos/board/erd/battery_data_erd9935_common_s2mf301.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9935-erd9935-cp-s5143ap-sit.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung/exynos-cpif.h \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung,sysmmu-v9.h \
+  scripts/dtc/include-prefixes/dt-bindings/clock/s5e9935.h \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9935-erd9935-gnss.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung/exynos-gnss.h \
+  scripts/dtc/include-prefixes/dt-bindings/pci/pci.h \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9935-ap_pmic.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/panel/samsung-emulation-video-panel.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/display/exynos-display.h \
+  scripts/dtc/include-prefixes/dt-bindings/display/exynos-mipi-display.h \
+  arch/arm64/boot/dts/exynos/board/erd/panel/samsung-s6e3had-1440-3200-command-panel.dtsi

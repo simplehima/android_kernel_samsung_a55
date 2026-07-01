@@ -1,0 +1,25 @@
+arch/arm64/boot/dts/exynos/board/erd/.s5e9945_s5400-erd9945.dtbo.dts.tmp: \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9945_s5400-erd9945.dts \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9945_s5400-erd9945_common.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/s5e9945.h \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/arm-gic.h \
+  scripts/dtc/include-prefixes/dt-bindings/interrupt-controller/irq.h \
+  scripts/dtc/include-prefixes/dt-bindings/gpio/gpio.h \
+  arch/arm64/boot/dts/exynos/board/erd/battery_data_erd9945_common_s2mf301.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/pci/pci.h \
+  arch/arm64/boot/dts/exynos/board/erd/camera/s5e9945-erd9945-camera.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/camera/exynos_is_dt.h \
+  arch/arm64/boot/dts/exynos/board/erd/camera/module_hp2.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/camera/module_imx754.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/camera/module_imx754_mirrorflip.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/camera/module_imx564.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/camera/module_3lu.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/erd9945-pmic.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/erd9945-etc-pmic.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9945-erd9945-cp-s5400-sit.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/soc/samsung/exynos-cpif.h \
+  arch/arm64/boot/dts/exynos/board/erd/s5e9945-erd9945-gnss-s5400.dtsi \
+  arch/arm64/boot/dts/exynos/board/erd/panel/samsung-emulation-video-panel.dtsi \
+  scripts/dtc/include-prefixes/dt-bindings/display/exynos-display.h \
+  scripts/dtc/include-prefixes/dt-bindings/display/exynos-mipi-display.h \
+  arch/arm64/boot/dts/exynos/board/erd/panel/samsung-s6e3had-1440-3200-command-panel.dtsi
